@@ -1,12 +1,4 @@
-#include <QTRSensors.h>
-#include "TB6612.h"
-
-#define leds 13
-#define qtrLeds 11
-#define boton 12
-
-const uint8_t cantidad_sensores = 8;
-uint16_t SenIR[cantidad_sensores];
+          IR[cantidad_sensores];
 
 QTRSensors qtr;
 TB6612 puenteh;
@@ -50,7 +42,7 @@ void setup() {
 //---------- estas constantes son por si la pista tiene muchas curvas
 const float kp = 0.07;   // 0.07 con velocidad de 200
 const float ki = 0.000;  //0 con velocidad de 200
-const float kd = 0.645;  //0.645 con velocidad de 200
+const float kd = 0.000;  //0.645 con velocidad de 200
 
 // velocidad del sigue líneas
 const int velocidad_maxima = 40;  // 230 de velocidad funcional
@@ -106,7 +98,7 @@ void loop() {
   /* Esta parte sirve para comprobar los valores de las velocidades */
   // Serial.print("vel izq: ");
   // Serial.print(vel_motor_izquierdo);
-  // Serial.print(", vel der: ");
+  // Serial.print(", vel der: ");pñ
   // Serial.print(vel_motor_derecho);
   // Serial.print(", proportional: ");
   // Serial.print(proporcional);
